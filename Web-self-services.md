@@ -1,5 +1,3 @@
-# Web self-services
-
 Self-service is a global trend helping to lower cost in supermarkets, airports, fast-food restaurants, banks, car-parks, etc.
 
 Web self-services is the latest addition to this trend: Instead of having to pay for computing the customers' tasks, give them the code and let them compute it themselves! Reduced server costs and faster response times will ensue.
