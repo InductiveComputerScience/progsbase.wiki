@@ -5,7 +5,7 @@ Web self-services is the latest addition to this trend: Instead of having to pay
 ## How it works
 Ordinary web services work by getting a request, processing it on the server and then responding with the result. Web self-services work by instead sending the code that will produce the result. The code is executed on the customer's machine and the result is used. As in other cases where self-service is used, not all services should be made self-service, but a surprising amount can.
 
-An important aspect of web self-services is delivering code for the customer's platform: iOS apps runs compiled objective-C or compiled Swift (usually ARM-binaries), the web-browser runs JavaScript, the android app runs Java, the desktop app runs compiled C (x86 binaries), etc.
+An important aspect of web self-services is delivering code for the customer's platform: iOS apps runs compiled objective-C or compiled Swift (usually ARM-binaries), the web-browser runs JavaScript, the android app runs compiled Java (JVM bytecode), the desktop app runs compiled C (x86 binaries), etc.
 
 The self-service code can be easily cached on content delivery networks (CDNs) to further reduce server costs.
 
