@@ -1,1 +1,1 @@
-[The article has been moved here.](http://www.local-progsbase.com:8084/featuredpost/software-rot-and-classes-of-rot-resistance/)
+[The article has been moved here.](https://www.progsbase.com/featuredpost/software-rot-and-classes-of-rot-resistance/)
